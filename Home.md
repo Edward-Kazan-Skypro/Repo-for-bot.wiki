@@ -2,7 +2,7 @@
 Телеграм-бот, который отвечает на вопросы людей, интересующихся о том, что необходимо сделать для того, чтобы взять из приюта какого-либо питомца.
 
 # Backend:
-Java 17, Maven, Spring Boot, Spring Web, Spring Data, Spring JPA, GIT, REST, Swagger, Stream API, SQL, PostgreSQL
+Java 17, Maven, Spring Boot, Spring Web, Spring Data, Spring JPA, GIT, SQL, PostgreSQL
 # Front-end:
 Telegram
 # В проекте участвуют:
